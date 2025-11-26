@@ -1,1 +1,1 @@
-Game Status : Version A developed by me.
+Game Status : Version A + B developed by me.
